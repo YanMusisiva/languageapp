@@ -1,0 +1,70 @@
+{
+  "header": {
+    "courses": "Courses",
+    "dashboard": "Dashboard"
+  },
+  "hero": {
+    "title": "Unlock Your Global Potential with Langzona",
+    "subtitle": "Master new languages with our adaptive learning platform. Personalized lessons, real-world conversations, and expert teachers.",
+    "button": "Explore Courses"
+  },
+  "courses": {
+    "title": "Explore Our Courses",
+    "subtitle": "From beginner basics to advanced fluency, find the perfect course to match your learning goals and level."
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "motivation": "Your journey to fluency continues. Keep up the great work!",
+    "stats": {
+      "completed": "Courses Completed",
+      "words": "Words Learned",
+      "streak": "Day Streak"
+    },
+    "progress": {
+      "title": "Your Progress",
+      "subtitle": "Words learned in the last 7 days"
+    },
+    "recommendations": {
+      "title": "Recommended For You"
+    }
+  },
+  "course": {
+    "by": "By",
+    "start_learning": "Start Learning",
+    "download_offline": "Download for Offline",
+    "contact_teacher": "Contact Teacher",
+    "about_title": "About This Course",
+    "teacher_title": "Meet Your Teacher",
+    "voice_preview": {
+      "title": "Teacher Voice Preview",
+      "instructions": "Listen to a sample to hear your teacher's accent.",
+      "sample_sentence": "The quick brown fox jumps over the lazy dog.",
+      "listen_to": "Listen to",
+      "generating_voice": "Generating voice...",
+      "error": "Could not generate voice preview."
+    }
+  },
+  "payment": {
+    "title": "Unlock Teacher Contact",
+    "description": "For a one-time fee of $1.00, you will get access to your teacher's WhatsApp for direct questions and guidance.",
+    "processing": "Processing Payment...",
+    "success_title": "Payment Successful!",
+    "success_description": "Here is your teacher's contact information:",
+    "whatsapp": "WhatsApp",
+    "pay_button": "Pay $1.00 with Stripe"
+  },
+  "learn": {
+    "submit": "Submit",
+    "correct": "Correct!",
+    "incorrect": "Not quite. The correct answer is:",
+    "next_question": "Next Question",
+    "session_complete": "Lesson Complete!",
+    "back_to_course": "Back to Course"
+  },
+  "notifications": {
+    "offline_success": {
+      "title": "Course Downloaded",
+      "description": "This course is now available for offline learning."
+    }
+  }
+}

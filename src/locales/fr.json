@@ -1,0 +1,70 @@
+{
+  "header": {
+    "courses": "Cours",
+    "dashboard": "Tableau de bord"
+  },
+  "hero": {
+    "title": "Libérez Votre Potentiel Mondial avec Langzona",
+    "subtitle": "Maîtrisez de nouvelles langues avec notre plateforme d'apprentissage adaptative. Leçons personnalisées, conversations réelles et professeurs experts.",
+    "button": "Explorer les cours"
+  },
+  "courses": {
+    "title": "Découvrez Nos Cours",
+    "subtitle": "Des bases pour débutants à la maîtrise avancée, trouvez le cours parfait pour vos objectifs et votre niveau."
+  },
+  "dashboard": {
+    "welcome": "Bon retour",
+    "motivation": "Votre voyage vers la fluidité continue. Continuez votre excellent travail !",
+    "stats": {
+      "completed": "Cours terminés",
+      "words": "Mots appris",
+      "streak": "Série de jours"
+    },
+    "progress": {
+      "title": "Votre Progression",
+      "subtitle": "Mots appris au cours des 7 derniers jours"
+    },
+    "recommendations": {
+      "title": "Recommandé Pour Vous"
+    }
+  },
+  "course": {
+    "by": "Par",
+    "start_learning": "Commencer à apprendre",
+    "download_offline": "Télécharger pour hors ligne",
+    "contact_teacher": "Contacter le professeur",
+    "about_title": "À Propos de ce Cours",
+    "teacher_title": "Rencontrez Votre Professeur",
+    "voice_preview": {
+      "title": "Aperçu de la Voix du Professeur",
+      "instructions": "Écoutez un échantillon pour entendre l'accent de votre professeur.",
+      "sample_sentence": "Le rapide renard brun saute par-dessus le chien paresseux.",
+      "listen_to": "Écouter",
+      "generating_voice": "Génération de la voix...",
+      "error": "Impossible de générer l'aperçu vocal."
+    }
+  },
+  "payment": {
+    "title": "Débloquer le Contact du Professeur",
+    "description": "Pour des frais uniques de 1,00 $, vous aurez accès au WhatsApp de votre professeur pour des questions et des conseils directs.",
+    "processing": "Traitement du paiement...",
+    "success_title": "Paiement Réussi !",
+    "success_description": "Voici les coordonnées de votre professeur :",
+    "whatsapp": "WhatsApp",
+    "pay_button": "Payer 1,00 $ avec Stripe"
+  },
+  "learn": {
+    "submit": "Soumettre",
+    "correct": "Correct !",
+    "incorrect": "Pas tout à fait. La bonne réponse est :",
+    "next_question": "Question suivante",
+    "session_complete": "Leçon Terminée !",
+    "back_to_course": "Retour au cours"
+  },
+  "notifications": {
+    "offline_success": {
+      "title": "Cours Téléchargé",
+      "description": "Ce cours est maintenant disponible pour l'apprentissage hors ligne."
+    }
+  }
+}
